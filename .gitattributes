@@ -1,0 +1,5 @@
+* text=auto
+index.html -text
+*.md text eol=lf
+*.zip binary
+*.webp binary
